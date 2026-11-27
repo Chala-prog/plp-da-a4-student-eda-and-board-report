@@ -15,7 +15,7 @@ ok(all(k in pre for k in ["Audience","Decision","Big Idea","SCR"]),"storyboard b
 bm=" ".join(c.source for c in b.cells if c.cell_type=="markdown"); ok("Design change" in bm and "before.png" in " ".join(c.source for c in b.cells),"before/after + explanation")
 ok(sum(o.output_type=="error" for c in b.cells if c.cell_type=="code" for o in c.outputs)==0,"board_report no errors")
 rq=open(R+"requirements.txt").read().split(); ok({"pandas","numpy","matplotlib","seaborn"}<=set(rq),"requirements")
-dm=open(R+"dashboard.md").read(); ok("Looker" in dm and dm.count("![")>=2,"dashboard.md Looker + >=2 screenshots (link still placeholder)")
+dm=open(R+"dashboard.md").read(); ok("Looker" in dm and (dm.count("![")+dm.count("<img"))>=2,"dashboard.md Looker + >=2 screenshots (link still placeholder)")
 # --- extra checks: stale files and unfinished dashboard.md
 for f in ["student_performance_eda.ipynb","build_report.py","board_report.png","board_report.pdf","duka_board_report.png","dashboard.html","reports/board_report.png","reports/board_report.pdf","figures/05_bar_score_by_study_quartile.png"]:
     ok(not os.path.exists(R+f), "stale file removed: "+f)
