@@ -11,7 +11,7 @@
 5. **Trend:** a time series (or column chart) of `SUM(revenue)` by `month`, with a title that states the insight, for example "Q2 was flat on Q1: April peaked".
 6. **Breakdowns:** three bar charts of `SUM(revenue)` by `branch`, by `product` and by `channel`, each sorted descending. Highlight one bar colour (blue) and keep the rest grey.
 7. **Filter controls:** drop-down lists for `branch`, `channel` and `product`, and a date range control on `order_date`.
-8. **Share:** Share → Manage access → *Anyone with the link* → Viewer; copy the link into the placeholder above.
+8. **Share:** Share → Manage access → *Anyone with the link* → Viewer; copy the link.
 9. **Screenshots:** with the dashboard showing, take one full-page screenshot and one with a filter applied (for example Branch = Mombasa). Save them as `screenshots/looker_1_overview.png` and `screenshots/looker_2_filtered.png`.
 
 ## Screenshots (Looker Studio)
